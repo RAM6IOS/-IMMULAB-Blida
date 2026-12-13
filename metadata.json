@@ -1,0 +1,6 @@
+{
+  "name": "IMMULAB Blida",
+  "description": "IMMULAB — Laboratoire d'Analyses Médicales et d'Immunologie (Dr. OULDALI épouse BELHAMIDI) à Blida, Algérie.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

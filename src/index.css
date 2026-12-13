@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #002541;
+  --color-on-primary: #FFFFFF;
+  --color-primary-container: #0B3B60;
+  --color-on-primary-container: #D0E4FF;
+  --color-secondary: #00696C;
+  --color-on-secondary: #FFFFFF;
+  --color-secondary-container: #D9F5F5;
+  --color-on-secondary-container: #003738;
+  --color-teal-accent: #0E8A8D;
+  --color-on-teal-accent: #111111;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #93000A;
+  --color-background: #F4F8FB;
+  --color-on-background: #1A1C1E;
+  --color-surface: #F4F8FB;
+  --color-surface-container-lowest: #FFFFFF;
+  --color-surface-container-low: #EDF1FA;
+  --color-surface-container: #E4EAF2;
+  --color-surface-container-high: #DEE3EB;
+  --color-on-surface: #1A1C1E;
+  --color-on-surface-variant: #42474E;
+  --color-outline: #73777F;
+  --color-outline-variant: #C2C7CF;
+  --color-inverse-surface: #0B3B60;
+  --color-inverse-on-surface: #F4F8FB;
+
+  --font-display: "Alegreya", Georgia, serif;
+  --font-headline: "Alegreya", Georgia, serif;
+  --font-title: "Recursive", system-ui, sans-serif;
+  --font-body: "Recursive", system-ui, sans-serif;
+  --font-label: "Recursive", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", monospace;
+
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 56px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-lg-mobile: 28px;
+  --text-headline-lg-mobile--line-height: 34px;
+  --text-headline-lg-mobile--letter-spacing: -0.2px;
+  --text-headline-lg-mobile--font-weight: 700;
+
+  --text-headline-md: 26px;
+  --text-headline-md--line-height: 34px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 20px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--letter-spacing: 0px;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-md: 18px;
+  --text-title-md--line-height: 26px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 17px;
+  --text-body-lg--line-height: 27px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0px;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--letter-spacing: 0.1px;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-lg: 15px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.1px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 13px;
+  --text-label-md--line-height: 18px;
+  --text-label-md--letter-spacing: 0.2px;
+  --text-label-md--font-weight: 600;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.5px;
+  --text-label-sm--font-weight: 500;
+
+  --transition-duration-state-change: 150ms;
+  --transition-timing-function-state-change: ease-out;
+}
+
+.material-symbols-outlined {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+}
+
+html[dir="rtl"] body {
+  font-family: "Noto Sans Arabic", "Recursive", system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
